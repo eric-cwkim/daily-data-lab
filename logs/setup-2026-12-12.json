@@ -1,0 +1,39 @@
+{
+  "kind": "setup",
+  "date_local": "2026-12-12",
+  "timezone": "America/Los_Angeles",
+  "status": "completed",
+  "not_a_daily_experiment": true,
+  "repository": "eric-cwkim/daily-data-lab",
+  "checks": [
+    {
+      "command": "python3 examples/setup_smoke.py",
+      "python_version": "3.14.0",
+      "exit_code": 0,
+      "actual": {
+        "dataset": "synthetic_setup_fixture",
+        "count": 3,
+        "total": 60,
+        "status": "passed"
+      }
+    }
+  ],
+  "commits": [
+    {
+      "sha": "44ed0da0458019a638cd4cdbf3ec4d08ed4c213d",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/commit/44ed0da0458019a638cd4cdbf3ec4d08ed4c213d",
+      "author_login": "eric-cwkim"
+    }
+  ],
+  "schedule": {
+    "status": "active",
+    "timezone": "America/Los_Angeles",
+    "first_run": "2026-12-13T00:00:00-08:00",
+    "last_scheduled_run": "2027-01-11T00:00:00-08:00",
+    "count": 30,
+    "actual_runs": 0,
+    "environment_selection": "inherited",
+    "environment_details": null
+  },
+  "contribution_graph_status": "not_checked"
+}
