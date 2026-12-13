@@ -1,0 +1,20 @@
+{
+  "dataset": "synthetic_orders",
+  "input_rows": 9,
+  "parameters": {
+    "min_orders": 2,
+    "min_total_cents": 10000
+  },
+  "rows": [
+    {
+      "category": "Robotics",
+      "paid_order_count": 2,
+      "total_cents": 13000
+    },
+    {
+      "category": "Analytics",
+      "paid_order_count": 2,
+      "total_cents": 10000
+    }
+  ]
+}
