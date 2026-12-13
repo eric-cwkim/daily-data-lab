@@ -1,0 +1,119 @@
+{
+  "date_local": "2026-12-13",
+  "timezone": "America/Los_Angeles",
+  "day": 1,
+  "planned_level": "M",
+  "status": "completed",
+  "started_at": "2026-12-13T11:24:47-08:00",
+  "finished_at": "2026-12-13T11:26:35-08:00",
+  "tasks": [
+    {
+      "topic": "SQLite GROUP BY/HAVING",
+      "status": "completed"
+    },
+    {
+      "topic": "Confirm account, default branch, repository instructions and runtime",
+      "status": "completed",
+      "details": "eric-cwkim; main; complete repository tree contained no AGENTS.md; Python 3.12.16, SQLite 3.53.1 on Linux."
+    }
+  ],
+  "artifacts": [
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-13-sql-group-by-having/README.md",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/70895fabef2218fc8d959172eac932bcc794f241/labs/2026-12-13-sql-group-by-having/README.md",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-13-sql-group-by-having/fixture.sql",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/70895fabef2218fc8d959172eac932bcc794f241/labs/2026-12-13-sql-group-by-having/fixture.sql",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-13-sql-group-by-having/results.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/70895fabef2218fc8d959172eac932bcc794f241/labs/2026-12-13-sql-group-by-having/results.json",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-13-sql-group-by-having/solution.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/70895fabef2218fc8d959172eac932bcc794f241/labs/2026-12-13-sql-group-by-having/solution.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-13-sql-group-by-having/solution.sql",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/70895fabef2218fc8d959172eac932bcc794f241/labs/2026-12-13-sql-group-by-having/solution.sql",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-13-sql-group-by-having/verify.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/70895fabef2218fc8d959172eac932bcc794f241/labs/2026-12-13-sql-group-by-having/verify.py",
+      "data_kind": "synthetic"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python3 labs/2026-12-13-sql-group-by-having/solution.py",
+      "status": "passed",
+      "exit_code": 0,
+      "expected": [
+        [
+          "Robotics",
+          2,
+          13000
+        ],
+        [
+          "Analytics",
+          2,
+          10000
+        ]
+      ],
+      "observed": [
+        [
+          "Robotics",
+          2,
+          13000
+        ],
+        [
+          "Analytics",
+          2,
+          10000
+        ]
+      ]
+    },
+    {
+      "command": "python3 labs/2026-12-13-sql-group-by-having/verify.py",
+      "status": "passed",
+      "exit_code": 0,
+      "tests_run": 7,
+      "failures": 0
+    },
+    {
+      "command": "Run solution.py from /tmp and compare parsed output to results.json",
+      "status": "passed",
+      "exit_code": 0
+    }
+  ],
+  "commits": [
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "sha": "70895fabef2218fc8d959172eac932bcc794f241",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/commit/70895fabef2218fc8d959172eac932bcc794f241",
+      "author_login": "eric-cwkim"
+    }
+  ],
+  "pull_requests": [],
+  "contribution_graph_status": "not_checked",
+  "blockers": [],
+  "next_action": "Day 2: SQL JOIN comparison and movie-project reproducibility documentation.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed"
+    }
+  ]
+}
