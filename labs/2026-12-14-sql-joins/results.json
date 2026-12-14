@@ -1,0 +1,66 @@
+{
+  "dataset": "synthetic_join_fixture",
+  "queries": {
+    "inner_paid": [
+      {
+        "customer_id": 1,
+        "order_id": 10,
+        "amount_cents": 1000
+      },
+      {
+        "customer_id": 1,
+        "order_id": 11,
+        "amount_cents": 2000
+      }
+    ],
+    "left_paid": [
+      {
+        "customer_id": 1,
+        "order_id": 10,
+        "amount_cents": 1000
+      },
+      {
+        "customer_id": 1,
+        "order_id": 11,
+        "amount_cents": 2000
+      },
+      {
+        "customer_id": 2,
+        "order_id": null,
+        "amount_cents": null
+      },
+      {
+        "customer_id": 3,
+        "order_id": null,
+        "amount_cents": null
+      }
+    ],
+    "fanout": [
+      {
+        "order_id": 10,
+        "amount_cents": 1000,
+        "tag": "new"
+      },
+      {
+        "order_id": 10,
+        "amount_cents": 1000,
+        "tag": "web"
+      },
+      {
+        "order_id": 11,
+        "amount_cents": 2000,
+        "tag": "web"
+      }
+    ],
+    "unsafe_total": [
+      {
+        "total_cents": 4000
+      }
+    ],
+    "safe_total": [
+      {
+        "total_cents": 3000
+      }
+    ]
+  }
+}
