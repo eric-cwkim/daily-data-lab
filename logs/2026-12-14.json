@@ -1,0 +1,132 @@
+{
+  "date_local": "2026-12-14",
+  "timezone": "America/Los_Angeles",
+  "day": 2,
+  "planned_level": "M",
+  "status": "completed",
+  "started_at": "2026-12-14T00:08:45-08:00",
+  "finished_at": "2026-12-14T00:11:48-08:00",
+  "tasks": [
+    {
+      "topic": "INNER/LEFT JOIN and duplicate row comparison",
+      "status": "completed"
+    },
+    {
+      "topic": "Movie project: exact paths and data preparation guide",
+      "status": "completed"
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "sqlite": "3.53.1",
+    "account": "eric-cwkim",
+    "default_branches": "main",
+    "repository_instructions": "Both complete repository trees checked; no AGENTS.md found."
+  },
+  "artifacts": [
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-14-sql-joins/README.md",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/f4260edff267f32a79a2df9f316719c92d5ec0d4/labs/2026-12-14-sql-joins/README.md",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-14-sql-joins/fixture.sql",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/f4260edff267f32a79a2df9f316719c92d5ec0d4/labs/2026-12-14-sql-joins/fixture.sql",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-14-sql-joins/results.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/f4260edff267f32a79a2df9f316719c92d5ec0d4/labs/2026-12-14-sql-joins/results.json",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-14-sql-joins/solution.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/f4260edff267f32a79a2df9f316719c92d5ec0d4/labs/2026-12-14-sql-joins/solution.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-14-sql-joins/verify.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/f4260edff267f32a79a2df9f316719c92d5ec0d4/labs/2026-12-14-sql-joins/verify.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/Movie_recommendation_MLproject",
+      "path": "README.md",
+      "url": "https://github.com/eric-cwkim/Movie_recommendation_MLproject/blob/0e3f032b93f44c9cafc0eb5aa5c2f53147449f52/README.md",
+      "data_kind": "documentation"
+    },
+    {
+      "repository": "eric-cwkim/Movie_recommendation_MLproject",
+      "path": "docs/reproduction.md",
+      "url": "https://github.com/eric-cwkim/Movie_recommendation_MLproject/blob/0e3f032b93f44c9cafc0eb5aa5c2f53147449f52/docs/reproduction.md",
+      "data_kind": "documentation"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python3 labs/2026-12-14-sql-joins/solution.py",
+      "exit_code": 0,
+      "status": "passed",
+      "working_directory": "/tmp (absolute script path)",
+      "actual": {
+        "inner_rows": 2,
+        "left_rows": 4,
+        "fanout_rows": 3,
+        "unsafe_total_cents": 4000,
+        "safe_total_cents": 3000
+      }
+    },
+    {
+      "command": "python3 labs/2026-12-14-sql-joins/verify.py",
+      "exit_code": 0,
+      "status": "passed",
+      "tests_run": 6,
+      "failures": 0
+    },
+    {
+      "method": "Compare guide and corrected README paths to complete GitHub tree",
+      "status": "passed",
+      "guide_paths": 8,
+      "directory_entries": 13,
+      "passed": true
+    },
+    {
+      "method": "Inspect supervised_pipeline.py function definitions and relative cache defaults",
+      "status": "passed"
+    },
+    {
+      "method": "Movie project dependency installation, model training and metric reproduction",
+      "status": "not_run",
+      "reason": "Documentation-only task; no dataset or model change."
+    }
+  ],
+  "commits": [
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "sha": "f4260edff267f32a79a2df9f316719c92d5ec0d4",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/commit/f4260edff267f32a79a2df9f316719c92d5ec0d4",
+      "author_login": "eric-cwkim"
+    },
+    {
+      "repository": "eric-cwkim/Movie_recommendation_MLproject",
+      "sha": "0e3f032b93f44c9cafc0eb5aa5c2f53147449f52",
+      "url": "https://github.com/eric-cwkim/Movie_recommendation_MLproject/commit/0e3f032b93f44c9cafc0eb5aa5c2f53147449f52",
+      "author_login": "eric-cwkim"
+    }
+  ],
+  "pull_requests": [],
+  "contribution_graph_status": "not_checked",
+  "blockers": [],
+  "next_action": "Day 3: NULL, COALESCE and conditional aggregation.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed"
+    }
+  ]
+}
