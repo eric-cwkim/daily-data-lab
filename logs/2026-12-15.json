@@ -1,0 +1,118 @@
+{
+  "date_local": "2026-12-15",
+  "timezone": "America/Los_Angeles",
+  "day": 3,
+  "planned_level": "L",
+  "status": "completed",
+  "started_at": "2026-12-15T00:07:44-08:00",
+  "finished_at": "2026-12-15T08:08:56Z",
+  "tasks": [
+    {
+      "topic": "NULL, COALESCE, and conditional aggregation",
+      "status": "completed",
+      "substitution_reason": null,
+      "scope": "Independent synthetic SQLite lab; no existing-project change scheduled on day 3."
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "account": "eric-cwkim",
+    "default_branch": "main",
+    "base_head": "b6011205305f25a7a4158bb14223fca602fe0db0",
+    "repository_instructions": "Recursive repository tree contains no AGENTS.md; user-provided instructions followed.",
+    "workspace": "Isolated day3 directory; existing day1/day2 directories preserved."
+  },
+  "artifacts": [
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-15-sql-null-coalesce/fixture.sql",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-15-sql-null-coalesce/fixture.sql",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-15-sql-null-coalesce/solution.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-15-sql-null-coalesce/solution.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-15-sql-null-coalesce/verify.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-15-sql-null-coalesce/verify.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-15-sql-null-coalesce/results.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-15-sql-null-coalesce/results.json",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-15-sql-null-coalesce/README.md",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-15-sql-null-coalesce/README.md",
+      "data_kind": "synthetic"
+    }
+  ],
+  "checks": [
+    {
+      "command": "cd labs/2026-12-15-sql-null-coalesce && python3 solution.py > results.json",
+      "status": "passed",
+      "exit_code": 0,
+      "expected": {
+        "known_average_cents": 600,
+        "zero_imputed_average_cents": 400,
+        "paid_missing_amount_count": 1
+      },
+      "observed": {
+        "data_kind": "synthetic",
+        "summary": {
+          "order_count": 6,
+          "known_amount_count": 4,
+          "missing_amount_count": 2,
+          "known_total_cents": 2400,
+          "display_total_cents": 2400,
+          "known_average_cents": 600,
+          "zero_imputed_average_cents": 400,
+          "paid_order_count": 3,
+          "paid_missing_amount_count": 1,
+          "paid_known_total_cents": 1200,
+          "unknown_status_count": 1
+        },
+        "null_predicates": {
+          "is_null_count": 2,
+          "equals_null_count": 0
+        }
+      }
+    },
+    {
+      "command": "cd labs/2026-12-15-sql-null-coalesce && python3 verify.py",
+      "status": "passed",
+      "exit_code": 0,
+      "tests_run": 6,
+      "failures": 0,
+      "coverage": [
+        "fixture totals and counts",
+        "IS NULL versus = NULL",
+        "all unknown amounts",
+        "empty input",
+        "true zero",
+        "nonpaid and unknown statuses"
+      ],
+      "output": "test_all_unknown_amounts_remain_unknown (__main__.NullAggregationTests.test_all_unknown_amounts_remain_unknown) ... ok\ntest_empty_input_is_not_zero_valued_observations (__main__.NullAggregationTests.test_empty_input_is_not_zero_valued_observations) ... ok\ntest_fixture_distinguishes_missing_zero_and_paid (__main__.NullAggregationTests.test_fixture_distinguishes_missing_zero_and_paid) ... ok\ntest_nonpaid_and_unknown_status_are_not_paid (__main__.NullAggregationTests.test_nonpaid_and_unknown_status_are_not_paid) ... ok\ntest_null_requires_is_null (__main__.NullAggregationTests.test_null_requires_is_null) ... ok\ntest_true_zero_is_known_and_counted (__main__.NullAggregationTests.test_true_zero_is_known_and_counted) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.005s\n\nOK\n"
+    }
+  ],
+  "commits": [],
+  "commit_recording_note": "This light-day lab, index, and log are published together in one commit. Its SHA, URL, and verified author are reported in the execution response rather than written recursively into this log.",
+  "pull_requests": [],
+  "contribution_graph_status": "not_checked",
+  "blockers": [],
+  "next_action": "Day 4 (2026-12-16): deduplication and deterministic ordering; do not backfill missed dates.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed"
+    }
+  ]
+}
