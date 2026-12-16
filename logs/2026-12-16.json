@@ -1,0 +1,129 @@
+{
+  "date_local": "2026-12-16",
+  "timezone": "America/Los_Angeles",
+  "day": 4,
+  "planned_level": "L",
+  "status": "completed",
+  "started_at": "2026-12-16T08:14:00Z",
+  "finished_at": "2026-12-16T08:15:13Z",
+  "tasks": [
+    {
+      "topic": "Deduplication and deterministic ordering",
+      "status": "completed",
+      "substitution_reason": null,
+      "scope": "Independent synthetic SQL lab; no existing-project improvement scheduled."
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "account": "eric-cwkim",
+    "default_branch": "main",
+    "base_head": "f9558dee9d9b79cd767d30cbd5605d03ca992ae7",
+    "repository_instructions": "No AGENTS.md found in recursive repository tree. User-provided instructions followed.",
+    "workspace": "Fresh isolated day4 directory; previous work preserved."
+  },
+  "artifacts": [
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-16-sql-dedup-ordering/README.md",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-16-sql-dedup-ordering/README.md",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-16-sql-dedup-ordering/fixture.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-16-sql-dedup-ordering/fixture.json",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-16-sql-dedup-ordering/solution.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-16-sql-dedup-ordering/solution.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-16-sql-dedup-ordering/verify.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-16-sql-dedup-ordering/verify.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-16-sql-dedup-ordering/results.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-16-sql-dedup-ordering/results.json",
+      "data_kind": "synthetic"
+    }
+  ],
+  "checks": [
+    {
+      "command": "cd labs/2026-12-16-sql-dedup-ordering && python3 solution.py > results.json",
+      "status": "passed",
+      "exit_code": 0,
+      "expected": {
+        "raw_count": 8,
+        "distinct_payload_count": 7,
+        "business_event_count": 4,
+        "ordered_source_ids": [
+          202,
+          301,
+          402,
+          103
+        ]
+      },
+      "observed": {
+        "data_kind": "synthetic",
+        "raw_count": 8,
+        "distinct_payload_count": 7,
+        "business_event_count": 4,
+        "selected": [
+          {
+            "source_id": 202,
+            "event_id": "B",
+            "updated_at": "2026-12-02T09:00:00Z",
+            "score": 90
+          },
+          {
+            "source_id": 301,
+            "event_id": "C",
+            "updated_at": "2026-12-02T09:00:00Z",
+            "score": 90
+          },
+          {
+            "source_id": 402,
+            "event_id": "D",
+            "updated_at": "2026-12-03T09:00:00Z",
+            "score": 90
+          },
+          {
+            "source_id": 103,
+            "event_id": "A",
+            "updated_at": "2026-12-02T09:00:00Z",
+            "score": 80
+          }
+        ]
+      }
+    },
+    {
+      "command": "cd labs/2026-12-16-sql-dedup-ordering && python3 verify.py",
+      "status": "passed",
+      "exit_code": 0,
+      "tests_run": 5,
+      "failures": 0,
+      "shuffled_inputs_checked": 30,
+      "output": "test_deduplicating_survivors_is_idempotent (__main__.DedupTests.test_deduplicating_survivors_is_idempotent) ... ok\ntest_empty_input (__main__.DedupTests.test_empty_input) ... ok\ntest_exact_duplicates_and_versions_are_different (__main__.DedupTests.test_exact_duplicates_and_versions_are_different) ... ok\ntest_latest_version_wins_even_if_score_drops (__main__.DedupTests.test_latest_version_wins_even_if_score_drops) ... ok\ntest_reordering_input_keeps_identical_results (__main__.DedupTests.test_reordering_input_keeps_identical_results) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.010s\n\nOK\n"
+    }
+  ],
+  "commits": [],
+  "commit_recording_note": "Lab, index, and log are published in one cohesive commit. The final commit SHA, URL, and verified author are provided in the execution response to avoid self-reference.",
+  "pull_requests": [],
+  "contribution_graph_status": "not_checked",
+  "blockers": [],
+  "next_action": "Day 5: schema, missingness, and type conversion validation; movie project dependency and small-run checks.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed"
+    }
+  ]
+}

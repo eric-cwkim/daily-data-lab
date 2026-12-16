@@ -1,0 +1,32 @@
+{
+  "data_kind": "synthetic",
+  "raw_count": 8,
+  "distinct_payload_count": 7,
+  "business_event_count": 4,
+  "selected": [
+    {
+      "source_id": 202,
+      "event_id": "B",
+      "updated_at": "2026-12-02T09:00:00Z",
+      "score": 90
+    },
+    {
+      "source_id": 301,
+      "event_id": "C",
+      "updated_at": "2026-12-02T09:00:00Z",
+      "score": 90
+    },
+    {
+      "source_id": 402,
+      "event_id": "D",
+      "updated_at": "2026-12-03T09:00:00Z",
+      "score": 90
+    },
+    {
+      "source_id": 103,
+      "event_id": "A",
+      "updated_at": "2026-12-02T09:00:00Z",
+      "score": 80
+    }
+  ]
+}
