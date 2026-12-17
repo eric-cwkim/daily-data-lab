@@ -1,0 +1,7 @@
+movie_id,runtime_minutes,rating
+tt0001,90,4.5
+tt0002,\N,3
+tt0003,90.5,NaN
+,-1,6
+tt0005,120,0
+tt0006,99,

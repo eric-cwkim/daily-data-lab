@@ -1,0 +1,45 @@
+{
+  "data_kind": "synthetic",
+  "accepted_count": 3,
+  "rejected_count": 3,
+  "accepted": [
+    {
+      "movie_id": "tt0001",
+      "runtime_minutes": 90,
+      "rating": 4.5
+    },
+    {
+      "movie_id": "tt0002",
+      "runtime_minutes": null,
+      "rating": 3.0
+    },
+    {
+      "movie_id": "tt0005",
+      "runtime_minutes": 120,
+      "rating": 0.0
+    }
+  ],
+  "rejected": [
+    {
+      "line": 4,
+      "errors": [
+        "runtime_minutes: expected positive integer",
+        "rating: expected finite value in [0, 5]"
+      ]
+    },
+    {
+      "line": 5,
+      "errors": [
+        "movie_id: required tt-prefixed numeric ID",
+        "runtime_minutes: expected positive integer",
+        "rating: expected finite value in [0, 5]"
+      ]
+    },
+    {
+      "line": 7,
+      "errors": [
+        "rating: required"
+      ]
+    }
+  ]
+}
