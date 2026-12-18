@@ -1,0 +1,106 @@
+{
+  "date_local": "2026-12-18",
+  "timezone": "America/Los_Angeles",
+  "day": 6,
+  "planned_level": "M",
+  "status": "completed",
+  "started_at": "2026-12-18T08:14:20Z",
+  "finished_at": "2026-12-18T08:16:07Z",
+  "tasks": [
+    {
+      "topic": "Date aggregation and daily trends",
+      "status": "completed",
+      "substitution_reason": null,
+      "scope": "Independent synthetic lab; no existing-project improvement scheduled."
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "account": "eric-cwkim",
+    "default_branch": "main",
+    "base_head": "86f0fa4571f0e5b9aac96a0db518bfd296632a41",
+    "repository_instructions": "No AGENTS.md in complete recursive repository tree. User instructions followed.",
+    "workspace": "Fresh day6 directory; prior work preserved."
+  },
+  "artifacts": [
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-18-daily-trends/README.md",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-18-daily-trends/README.md",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-18-daily-trends/fixture.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-18-daily-trends/fixture.json",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-18-daily-trends/solution.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-18-daily-trends/solution.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-18-daily-trends/verify.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-18-daily-trends/verify.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-18-daily-trends/results.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-18-daily-trends/results.json",
+      "data_kind": "synthetic"
+    }
+  ],
+  "checks": [
+    {
+      "command": "cd labs/2026-12-18-daily-trends && python3 solution.py",
+      "exit_code": 0,
+      "output": "{\n  \"data_kind\": \"synthetic\",\n  \"timezone\": \"America/Los_Angeles\",\n  \"coverage_assumption\": \"Complete event capture for every requested date\",\n  \"input_count\": 8,\n  \"included_count\": 6,\n  \"excluded_count\": 2,\n  \"daily\": [\n    {\n      \"date\": \"2026-12-13\",\n      \"event_count\": 2,\n      \"total_cents\": 1500,\n      \"cumulative_cents\": 1500,\n      \"change_cents\": null,\n      \"change_percent\": null\n    },\n    {\n      \"date\": \"2026-12-14\",\n      \"event_count\": 1,\n      \"total_cents\": 2000,\n      \"cumulative_cents\": 3500,\n      \"change_cents\": 500,\n      \"change_percent\": 33.33\n    },\n    {\n      \"date\": \"2026-12-15\",\n      \"event_count\": 0,\n      \"total_cents\": 0,\n      \"cumulative_cents\": 3500,\n      \"change_cents\": -2000,\n      \"change_percent\": -100.0\n    },\n    {\n      \"date\": \"2026-12-16\",\n      \"event_count\": 2,\n      \"total_cents\": 1000,\n      \"cumulative_cents\": 4500,\n      \"change_cents\": 1000,\n      \"change_percent\": null\n    },\n    {\n      \"date\": \"2026-12-17\",\n      \"event_count\": 1,\n      \"total_cents\": 500,\n      \"cumulative_cents\": 5000,\n      \"change_cents\": -500,\n      \"change_percent\": -50.0\n    }\n  ]\n}\n",
+      "status": "passed",
+      "expected": {
+        "included_count": 6,
+        "excluded_count": 2,
+        "daily_counts": [
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        "final_cumulative_cents": 5000
+      }
+    },
+    {
+      "command": "cd labs/2026-12-18-daily-trends && python3 verify.py",
+      "exit_code": 0,
+      "output": "test_basic_iso_range_is_normalized (__main__.DailyTrendTests.test_basic_iso_range_is_normalized) ... ok\ntest_dst_uses_zone_rules_not_fixed_offset (__main__.DailyTrendTests.test_dst_uses_zone_rules_not_fixed_offset) ... ok\ntest_empty_input_keeps_calendar (__main__.DailyTrendTests.test_empty_input_keeps_calendar) ... ok\ntest_fixture_and_calendar_changes (__main__.DailyTrendTests.test_fixture_and_calendar_changes) ... ok\ntest_invalid_inputs_fail_explicitly (__main__.DailyTrendTests.test_invalid_inputs_fail_explicitly) ... ok\ntest_leap_day_and_valid_zero_amount (__main__.DailyTrendTests.test_leap_day_and_valid_zero_amount) ... ok\ntest_midnight_and_explicit_offset (__main__.DailyTrendTests.test_midnight_and_explicit_offset) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.005s\n\nOK\n",
+      "status": "passed",
+      "tests_run": 7,
+      "failures": 0
+    }
+  ],
+  "commits": [],
+  "commit_recording_note": "One cohesive commit contains the lab, index and this log. Its final SHA, URL and verified author are provided in the response to avoid self-reference.",
+  "pull_requests": [],
+  "contribution_graph_status": "not_checked",
+  "blockers": [],
+  "carried_forward": [
+    {
+      "source": "logs/2026-12-17.json",
+      "task": "Movie dependency environment",
+      "status": "unresolved_not_retested_today",
+      "reason": "Previously observed NumPy wheel and transformers/tokenizers pin conflicts."
+    }
+  ],
+  "next_action": "Day 7: ROW_NUMBER/RANK comparison and week-01 report, including the existing dependency blocker.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed"
+    }
+  ]
+}

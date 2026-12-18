@@ -9,5 +9,6 @@ The pilot began on December 13, 2026. Completed experiments are listed below.
 | 2026-12-15 | 3 | NULL, COALESCE, and conditional aggregation | completed — 6 checks passed | [Lab](2026-12-15-sql-null-coalesce/README.md) |
 | 2026-12-16 | 4 | Deduplication and deterministic ordering | completed — 5 checks passed | [Lab](2026-12-16-sql-dedup-ordering/README.md) |
 | 2026-12-17 | 5 | Schema, missingness, and type conversion | lab completed — 7 checks passed; movie environment blocked | [Lab](2026-12-17-schema-validation/README.md) |
+| 2026-12-18 | 6 | Local date aggregation and daily trends | completed — 7 checks passed | [Lab](2026-12-18-daily-trends/README.md) |
 
 Add one row per scheduled date after execution. Preserve failed and blocked states until a verified retry completes.
