@@ -1,0 +1,67 @@
+{
+  "data_kind": "synthetic",
+  "ranked": [
+    {
+      "group_name": "A",
+      "item_id": 101,
+      "score": 90,
+      "row_number": 1,
+      "score_rank": 1
+    },
+    {
+      "group_name": "A",
+      "item_id": 102,
+      "score": 90,
+      "row_number": 2,
+      "score_rank": 1
+    },
+    {
+      "group_name": "A",
+      "item_id": 103,
+      "score": 80,
+      "row_number": 3,
+      "score_rank": 3
+    },
+    {
+      "group_name": "A",
+      "item_id": 104,
+      "score": 70,
+      "row_number": 4,
+      "score_rank": 4
+    },
+    {
+      "group_name": "B",
+      "item_id": 201,
+      "score": 60,
+      "row_number": 1,
+      "score_rank": 1
+    },
+    {
+      "group_name": "B",
+      "item_id": 202,
+      "score": 50,
+      "row_number": 2,
+      "score_rank": 2
+    },
+    {
+      "group_name": "B",
+      "item_id": 203,
+      "score": 50,
+      "row_number": 3,
+      "score_rank": 2
+    }
+  ],
+  "top_two_rows": [
+    101,
+    102,
+    201,
+    202
+  ],
+  "top_two_competition_ranks": [
+    101,
+    102,
+    201,
+    202,
+    203
+  ]
+}

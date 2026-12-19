@@ -1,0 +1,173 @@
+{
+  "date_local": "2026-12-19",
+  "timezone": "America/Los_Angeles",
+  "day": 7,
+  "planned_level": "L",
+  "status": "completed",
+  "started_at": "2026-12-19T08:14:49Z",
+  "finished_at": "2026-12-19T08:17:20Z",
+  "tasks": [
+    {
+      "topic": "ROW_NUMBER/RANK comparison",
+      "status": "completed",
+      "substitution_reason": null
+    },
+    {
+      "topic": "Week 1 report",
+      "status": "completed"
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "account": "eric-cwkim",
+    "default_branch": "main",
+    "base_head": "a387853fb53b260a67e1ba09abce134c4a4f3375",
+    "repository_instructions": "No AGENTS.md in complete recursive tree; fresh day7 directory, previous work preserved."
+  },
+  "artifacts": [
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-19-sql-ranking/fixture.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-19-sql-ranking/fixture.json",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-19-sql-ranking/solution.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-19-sql-ranking/solution.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-19-sql-ranking/verify.py",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-19-sql-ranking/verify.py",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-19-sql-ranking/results.json",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-19-sql-ranking/results.json",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "labs/2026-12-19-sql-ranking/README.md",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/labs/2026-12-19-sql-ranking/README.md",
+      "data_kind": "synthetic"
+    },
+    {
+      "repository": "eric-cwkim/daily-data-lab",
+      "path": "reports/week-01.md",
+      "url": "https://github.com/eric-cwkim/daily-data-lab/blob/main/reports/week-01.md",
+      "data_kind": "derived"
+    }
+  ],
+  "checks": [
+    {
+      "command": "python3 labs/2026-12-19-sql-ranking/solution.py > labs/2026-12-19-sql-ranking/results.json",
+      "exit_code": 0,
+      "status": "passed",
+      "observed": {
+        "data_kind": "synthetic",
+        "ranked": [
+          {
+            "group_name": "A",
+            "item_id": 101,
+            "score": 90,
+            "row_number": 1,
+            "score_rank": 1
+          },
+          {
+            "group_name": "A",
+            "item_id": 102,
+            "score": 90,
+            "row_number": 2,
+            "score_rank": 1
+          },
+          {
+            "group_name": "A",
+            "item_id": 103,
+            "score": 80,
+            "row_number": 3,
+            "score_rank": 3
+          },
+          {
+            "group_name": "A",
+            "item_id": 104,
+            "score": 70,
+            "row_number": 4,
+            "score_rank": 4
+          },
+          {
+            "group_name": "B",
+            "item_id": 201,
+            "score": 60,
+            "row_number": 1,
+            "score_rank": 1
+          },
+          {
+            "group_name": "B",
+            "item_id": 202,
+            "score": 50,
+            "row_number": 2,
+            "score_rank": 2
+          },
+          {
+            "group_name": "B",
+            "item_id": 203,
+            "score": 50,
+            "row_number": 3,
+            "score_rank": 2
+          }
+        ],
+        "top_two_rows": [
+          101,
+          102,
+          201,
+          202
+        ],
+        "top_two_competition_ranks": [
+          101,
+          102,
+          201,
+          202,
+          203
+        ]
+      }
+    },
+    {
+      "command": "python3 labs/2026-12-19-sql-ranking/verify.py",
+      "exit_code": 0,
+      "status": "passed",
+      "tests_run": 5,
+      "failures": 0,
+      "output": "test_all_tied_scores_keep_equal_rank (__main__.RankingTests.test_all_tied_scores_keep_equal_rank) ... ok\ntest_empty_and_singleton (__main__.RankingTests.test_empty_and_singleton) ... ok\ntest_input_order_does_not_change_numbering (__main__.RankingTests.test_input_order_does_not_change_numbering) ... ok\ntest_ties_and_rank_gaps (__main__.RankingTests.test_ties_and_rank_gaps) ... ok\ntest_top_two_cutoff_includes_ties_only_for_rank (__main__.RankingTests.test_top_two_cutoff_includes_ties_only_for_rank) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.003s\n\nOK\n"
+    },
+    {
+      "method": "Review six previous logs, lab paths in complete tree, and API commit records for week report",
+      "status": "passed",
+      "scope": "Historical tests summarized, not rerun"
+    }
+  ],
+  "commits": [],
+  "commit_recording_note": "One cohesive commit contains lab, index, weekly report and this log. Final SHA, URL and verified author are returned in the response.",
+  "pull_requests": [],
+  "contribution_graph_status": "not_checked",
+  "blockers": [],
+  "carried_forward": [
+    {
+      "source": "logs/2026-12-17.json",
+      "task": "Movie dependency environment",
+      "status": "unresolved_not_retested_today",
+      "reason": "NumPy binary availability and transformers/tokenizers pin conflicts"
+    }
+  ],
+  "next_action": "Dec 20 OFF; Dec 21 day 9 cache ID/row consistency and movie cache investigation.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "completed"
+    }
+  ]
+}
